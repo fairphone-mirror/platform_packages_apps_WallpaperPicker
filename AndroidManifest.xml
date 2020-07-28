@@ -9,7 +9,9 @@
 
     <uses-permission android:name="android.permission.SET_WALLPAPER" />
 
-    <application>
+    <application
+        android:label="@string/pick_wallpaper"
+        android:icon="@mipmap/ic_launcher_wallpaper">
 
         <activity
             android:name="com.android.wallpaperpicker.WallpaperPickerActivity"
