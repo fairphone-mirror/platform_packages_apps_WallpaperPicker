@@ -17,5 +17,7 @@
 
 <resources>
     <string-array name="wallpapers" translatable="false">
+    	<item>wallpaper_02</item>
+        <item>wallpaper_03</item>
     </string-array>
 </resources>
