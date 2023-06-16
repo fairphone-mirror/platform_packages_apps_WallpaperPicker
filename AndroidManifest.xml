@@ -19,6 +19,7 @@
             android:theme="@style/WallpaperTheme.Picker"
             android:label="@string/pick_wallpaper"
             android:icon="@mipmap/ic_launcher_wallpaper"
+            android:screenOrientation="portrait"
             android:finishOnCloseSystemDialogs="true"
             android:exported="true">
             <intent-filter>
