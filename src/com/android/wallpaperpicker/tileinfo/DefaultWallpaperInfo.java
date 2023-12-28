@@ -146,6 +146,9 @@ public class DefaultWallpaperInfo extends DrawableThumbWallpaperInfo {
         Resources res = context.getResources();
 
         if (defaultThumbFile.exists()) {
+            defaultThumbFile.delete();
+        }
+        if (defaultThumbFile.exists()) {
             thumb = BitmapFactory.decodeFile(defaultThumbFile.getAbsolutePath());
             defaultWallpaperExists = true;
         } else {
